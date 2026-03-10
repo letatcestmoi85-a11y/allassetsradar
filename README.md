@@ -1,2 +1,10 @@
-# allassetsradar
-All Assets Radar – your channel for financial markets, cryptocurrencies, stocks, gold, and global economic trends.
+ALL ASSETS RADAR
+
+Global market analysis platform covering:
+
+• Cryptocurrencies
+• Stock markets
+• Gold and commodities
+• AI and technology trends
+
+Website: https://allassetsradar.com
